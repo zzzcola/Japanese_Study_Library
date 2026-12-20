@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "books": [
+    {
+      "lesson": 12,
+      "transcript": "lesson12.txt",
+      "title": "第 142 页 · 例文",
+      "pages": [
+        {
+          "label": "第 142 页 · 例文截图",
+          "type": "正文",
+          "file": "lesson12.png"
+        }
+      ]
+    }
+  ]
+}
